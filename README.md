@@ -14,6 +14,16 @@ Cognis checks whether an AI agent followed the rules for using its tools. In the
 
 [Run Cognis locally](https://github.com/Xatreus/cognis#quick-start) · [Recording formats](https://github.com/Xatreus/cognis/blob/main/docs/trace-review.md)
 
+## Featured project · [Aetheris](https://github.com/Xatreus/Aetheris)
+
+Aetheris compares model releases on the same examples. In the handwritten digit experiment, a faster classifier cleared the 90% accuracy target but dropped from 98.89% to 95.87% overall. Its biggest loss was on the digit 8, where accuracy fell from 95.08% to 85.25%. Both drops exceeded the release limits.
+
+- **Compare models.** Train three scikit-learn classifiers locally, track experiments in MLflow and draw a digit to compare their predictions in the dashboard.
+- **Investigate drift.** See how reducing image contrast changes input and prediction distributions. The dashboard labels this experiment separately from live request metrics collected with OpenTelemetry and Prometheus.
+- **Review the evidence.** Download a read-only investigation report with the failed checks and suggested next steps. Optional local Ollama assistance cannot change the release decision.
+
+[Run the lab without an API key](https://github.com/Xatreus/Aetheris/blob/main/docs/ML_LAB.md) · [View the dashboard](https://github.com/Xatreus/Aetheris/blob/main/docs/dashboard.png)
+
 ## Preview this website
 
 The portfolio uses HTML, CSS and JavaScript. With Python installed, run these commands in a terminal.
