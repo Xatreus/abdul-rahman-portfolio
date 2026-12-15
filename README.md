@@ -4,6 +4,16 @@
 
 A collection of my work in AI agents, backend engineering and software reliability. Filter the projects by category, then select a card to see the problem, implementation details, technology stack and source code. Keyboard users can open a card with Enter or Space and close it with Escape.
 
+## Featured project · [RIFT](https://github.com/Xatreus/RIFT)
+
+RIFT gives AI applications a way to show how they built a prompt. In the [sample service notes](https://github.com/Xatreus/RIFT/blob/main/examples/atlas.md), Meridian owns Atlas, Atlas uses Orion, and Orion runs on Delta. You can follow those links to the source text and see which evidence fits into the model’s input budget.
+
+- **Find evidence.** Combine BM25 with vector search and compare the ranked passages before and after reranking.
+- **Inspect context.** Review selected, compressed and discarded text alongside active notes, session summaries and approved facts.
+- **Integrate locally.** Use HTTP, Python, the CLI or MCP. The CPU demo returns cited passages without a model-provider key.
+
+[Explore the graph](https://github.com/Xatreus/RIFT/blob/main/docs/graph.png) · [Read the benchmark and its limits](https://github.com/Xatreus/RIFT/tree/main/benchmarks)
+
 ## Featured project · [Cognis](https://github.com/Xatreus/cognis)
 
 Cognis checks whether an AI agent followed the rules for using its tools. In the [notebook example](https://github.com/Xatreus/cognis#try-a-recording-without-a-model), one version saves a note before approval. The next waits for approval. Reviewing both recordings shows exactly which step changed.

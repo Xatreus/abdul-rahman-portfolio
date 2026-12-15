@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="426" height="228" viewBox="0 0 426 228" role="img" aria-labelledby="title desc">
+  <title id="title">RIFT sample service graph</title>
+  <desc id="desc">Meridian owns Atlas. Atlas uses Orion. Orion runs on Delta.</desc>
+  <defs>
+    <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#2c455e"/></pattern>
+    <linearGradient id="route" gradientUnits="userSpaceOnUse" x1="68" x2="355"><stop stop-color="#68eddb"/><stop offset="1" stop-color="#80a8ff"/></linearGradient>
+    <marker id="arrow" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3"><path d="M0 0 6 3 0 6" stroke="none" fill="#83d9ec"/></marker>
+  </defs>
+  <rect x=".5" y=".5" width="425" height="227" rx="12" fill="#0a1321" stroke="#293a53"/>
+  <rect x="3" y="3" width="420" height="222" fill="url(#dots)"/>
+  <g fill="#92aec9" font-size="10" font-family="monospace" letter-spacing="1.7"><text x="18" y="24">SAMPLE RETRIEVAL PATH</text><text x="364" y="24">3 HOPS</text></g>
+  <g fill="none" stroke="url(#route)" stroke-width="1.6" marker-end="url(#arrow)">
+    <path d="M68 92V122Q68 147 118 147"/>
+    <path d="M164 128V88Q164 68 222 68"/>
+    <path d="M270 87V125Q270 147 314 147"/>
+  </g>
+  <g fill="#9fb7d7" font-size="12" font-family="monospace">
+    <text x="79" y="119">owns</text><text x="174" y="103">uses</text><text x="282" y="115">runs on</text>
+  </g>
+  <g font-family="sans-serif" font-size="14" font-weight="600" fill="#effbff" text-anchor="middle">
+    <rect x="18" y="54" width="100" height="38" rx="8" fill="#102736" stroke="#427c83"/><text x="68" y="78">Meridian</text>
+    <rect x="118" y="128" width="92" height="38" rx="8" fill="#10414b" stroke="#63edda"/><text x="164" y="152">Atlas</text>
+    <rect x="222" y="49" width="96" height="38" rx="8" fill="#1d2a49" stroke="#7099e9"/><text x="270" y="73">Orion</text>
+    <rect x="314" y="128" width="94" height="38" rx="8" fill="#1d2a49" stroke="#6277b8"/><text x="361" y="152">Delta</text>
+  </g>
+  <path d="M18 186H408" stroke="#24344a"/>
+  <text x="18" y="210" font-family="monospace" font-size="12" fill="#9ab7ce">Source · examples/atlas.md</text>
+</svg>
