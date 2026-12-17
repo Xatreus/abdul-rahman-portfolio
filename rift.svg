@@ -1,28 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="426" height="228" viewBox="0 0 426 228" role="img" aria-labelledby="title desc">
-  <title id="title">RIFT sample service graph</title>
-  <desc id="desc">Meridian owns Atlas. Atlas uses Orion. Orion runs on Delta.</desc>
-  <defs>
-    <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#2c455e"/></pattern>
-    <linearGradient id="route" gradientUnits="userSpaceOnUse" x1="68" x2="355"><stop stop-color="#68eddb"/><stop offset="1" stop-color="#80a8ff"/></linearGradient>
-    <marker id="arrow" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3"><path d="M0 0 6 3 0 6" stroke="none" fill="#83d9ec"/></marker>
-  </defs>
-  <rect x=".5" y=".5" width="425" height="227" rx="12" fill="#0a1321" stroke="#293a53"/>
-  <rect x="3" y="3" width="420" height="222" fill="url(#dots)"/>
-  <g fill="#92aec9" font-size="10" font-family="monospace" letter-spacing="1.7"><text x="18" y="24">SAMPLE RETRIEVAL PATH</text><text x="364" y="24">3 HOPS</text></g>
-  <g fill="none" stroke="url(#route)" stroke-width="1.6" marker-end="url(#arrow)">
-    <path d="M68 92V122Q68 147 118 147"/>
-    <path d="M164 128V88Q164 68 222 68"/>
-    <path d="M270 87V125Q270 147 314 147"/>
-  </g>
-  <g fill="#9fb7d7" font-size="12" font-family="monospace">
-    <text x="79" y="119">owns</text><text x="174" y="103">uses</text><text x="282" y="115">runs on</text>
-  </g>
-  <g font-family="sans-serif" font-size="14" font-weight="600" fill="#effbff" text-anchor="middle">
-    <rect x="18" y="54" width="100" height="38" rx="8" fill="#102736" stroke="#427c83"/><text x="68" y="78">Meridian</text>
-    <rect x="118" y="128" width="92" height="38" rx="8" fill="#10414b" stroke="#63edda"/><text x="164" y="152">Atlas</text>
-    <rect x="222" y="49" width="96" height="38" rx="8" fill="#1d2a49" stroke="#7099e9"/><text x="270" y="73">Orion</text>
-    <rect x="314" y="128" width="94" height="38" rx="8" fill="#1d2a49" stroke="#6277b8"/><text x="361" y="152">Delta</text>
-  </g>
-  <path d="M18 186H408" stroke="#24344a"/>
-  <text x="18" y="210" font-family="monospace" font-size="12" fill="#9ab7ce">Source · examples/atlas.md</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 426 228" width="426" height="228" role="img" aria-labelledby="title desc">
+<title id="title">RIFT browser edition</title>
+<desc id="desc">A sample question about running a weather script. RIFT surfaces its Python command with a link to lines 7 through 11 of the sample README.</desc>
+<defs>
+<linearGradient id="back" x2=".7" y2="1"><stop stop-color="#152c50"/><stop offset="1" stop-color="#091428"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#4375db"/><stop offset="1" stop-color="#76cdff"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="425" height="227" rx="16" fill="url(#back)" stroke="#365079"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#e4efff">
+<rect x="16" y="16" rx="9" width="394" height="41" stroke="url(#line)" fill="#0d1b30"/>
+<g stroke="#7cbbff" stroke-width="1.7" fill="none" stroke-linecap="round"><circle cx="36" cy="35" r="6"/><path d="m40 40 5 5"/></g>
+<text x="59" y="41" font-size="15">How do I run the weather script?</text>
+<rect x="370" y="23" rx="6" width="31" height="27" fill="#2466ed"/>
+<path d="M379 36.5h13m-5-5 5 5-5 5" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 70q1 10 11 11-10 1-11 11-1-10-11-11 10-1 11-11Z" fill="#82ceff"/>
+<text x="51" y="86" font-size="14.5" font-weight="600">Answer</text>
+<text x="401" y="85" font-size="10" text-anchor="end" letter-spacing="1.5" fill="#86bdff">SAMPLE FILE</text>
+<text x="24" y="113" font-size="14">Run the weather script from the project folder:</text>
+<rect x="23" y="125" rx="8" width="380" height="45" fill="#060f20" stroke="#2d4161"/>
+<text x="38" y="153" font-family="Consolas,monospace" fill="#92f7e5" font-size="15">python get_data.py</text>
+<rect x="23" y="183" width="164" height="27" rx="6" fill="#16345c"/>
+<text x="36" y="201" font-size="13" fill="#a2cdff">README.md · L7–11</text>
+<path d="m162 201 9-9m-7 0h7v7" fill="none" stroke="#9fcbff" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

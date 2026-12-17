@@ -6,7 +6,7 @@ A collection of my work in AI agents, backend engineering and software reliabili
 
 ## Featured project · [RIFT](https://github.com/Xatreus/RIFT)
 
-[Try RIFT in your browser](https://xatreus.github.io/abdul-rahman-portfolio/rift/). Search your own notes or ask **What runs on Delta?** to find two answers in different sample files. Inspect the matches, change the byte budget and copy the prompt with citations. This edition processes text in your tab and clears notes on reload.
+[Try RIFT in your browser](https://xatreus.github.io/abdul-rahman-portfolio/rift/). Ask **How do I run it?** in the sample project. RIFT shows the command and links to the instructions in the README. Add your own files to get an automatic summary, find commands or calculate totals and averages for complete numeric CSV columns. Copy the result or download it with citations. The dark blue workspace processes files in your tab and clears them on reload.
 
 The [full engine](https://github.com/Xatreus/RIFT#run-locally) gives applications local retrieval, memory and context assembly. It requires no hosted AI service.
 
