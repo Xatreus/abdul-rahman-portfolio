@@ -36,6 +36,16 @@ Aetheris compares model releases on the same examples. In the handwritten digit 
 
 [Run the lab without an API key](https://github.com/Xatreus/Aetheris/blob/main/docs/ML_LAB.md) · [View the dashboard](https://github.com/Xatreus/Aetheris/blob/main/docs/dashboard.png)
 
+## Featured project · [Lead Reviver](https://github.com/Xatreus/lead-reviver-)
+
+A proposal has been quiet for 36 days. The follow-up is overdue, and the customer asked about onboarding. In the [sample queue](lead-reviver.png), Maya’s proposal scores 95 out of 100. Open her draft to compare its claim about a 30-minute session with the approved pilot guide.
+
+- **Prioritize follow-ups.** Import a CSV, filter by stage or due date and inspect the reasons behind each score. Opted-out contacts are blocked from drafting.
+- **Check the evidence.** Search locally by keyword or use Gemini embeddings and pgvector. Each saved draft keeps its reference passages.
+- **Keep a person in control.** Use the offline template or choose from six providers. Email, SMS and LinkedIn messages stay in review. The app has no delivery integration.
+
+[Try the sample without a key](https://github.com/Xatreus/lead-reviver-#try-the-sample) · [See how workspace access works](https://github.com/Xatreus/lead-reviver-#workspace-access)
+
 ## Preview this website
 
 The portfolio uses HTML, CSS and JavaScript. With Python installed, run these commands in a terminal.
