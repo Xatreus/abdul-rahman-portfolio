@@ -6,11 +6,13 @@ A collection of my work in AI agents, backend engineering and software reliabili
 
 ## Featured project · [RIFT](https://github.com/Xatreus/RIFT)
 
-RIFT gives AI applications a way to show how they built a prompt. In the [sample service notes](https://github.com/Xatreus/RIFT/blob/main/examples/atlas.md), Meridian owns Atlas, Atlas uses Orion, and Orion runs on Delta. You can follow those links to the source text and see which evidence fits into the model’s input budget.
+[Try RIFT in your browser](https://xatreus.github.io/abdul-rahman-portfolio/rift/). Search your own notes or ask **What runs on Delta?** to find two answers in different sample files. Inspect the matches, change the byte budget and copy the prompt with citations. This edition processes text in your tab and clears notes on reload.
 
-- **Find evidence.** Combine BM25 with vector search and compare the ranked passages before and after reranking.
-- **Inspect context.** Review selected, compressed and discarded text alongside active notes, session summaries and approved facts.
-- **Integrate locally.** Use HTTP, Python, the CLI or MCP. The CPU demo returns cited passages without a model-provider key.
+The [full engine](https://github.com/Xatreus/RIFT#run-locally) gives applications local retrieval, memory and context assembly. It requires no hosted AI service.
+
+- **Find evidence.** Combine BM25 with vector search. Follow graph relationships back to their source sentences.
+- **Build context.** See which passages fit, what was compressed and why evidence was discarded. Return one excerpt or fuse several with their citations.
+- **Integrate and deploy.** Use the REST API, Python SDK, CLI or MCP. The single-host deployment uses a separate worker, PostgreSQL, pgvector, Redis and per-namespace access keys.
 
 [Explore the graph](https://github.com/Xatreus/RIFT/blob/main/docs/graph.png) · [Read the benchmark and its limits](https://github.com/Xatreus/RIFT/tree/main/benchmarks)
 
@@ -49,3 +51,5 @@ Open [the local preview](http://127.0.0.1:8080/). No build step or API keys are 
 ## Update a project
 
 Edit the `projects` array in [script.js](script.js). Each entry supplies both the project card and its detail panel. Keep the project ID unique, use an existing filter category and check the repository link. The page sections live in [index.html](index.html) and the responsive layout lives in [styles.css](styles.css).
+
+The static [RIFT browser edition](rift/) mirrors [apps/playground](https://github.com/Xatreus/RIFT/tree/main/apps/playground). Keep the four application files in sync and retain the [Apache 2.0 license](rift/LICENSE).

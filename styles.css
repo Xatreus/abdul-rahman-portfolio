@@ -8,3 +8,9 @@
 .project-card:focus-visible{outline:2px solid var(--tint);outline-offset:3px}
 @media(max-width:800px){main{overflow-x:clip}}
 @media(max-width:760px){.project-card[data-id="rift"]{grid-template-columns:minmax(0,1fr)}.rift-map{max-width:426px;justify-self:center}}
+.rift-details{font:600 12px var(--font);color:var(--tint);border:0;background:none;cursor:pointer;padding:8px 0}
+.rift-try{display:inline-flex;align-items:center;gap:18px;padding:11px 16px;border:1px solid #4faaa8;border-radius:7px;background:#14363e;font-size:13px;font-weight:800;color:#93f7e8;position:relative;margin-top:12px}
+.rift-try:hover,.rift-try:focus-visible{background:#1b484d}
+.project-card[data-id="rift"] .project-footer{flex-wrap:wrap;gap:6px}
+#modal-demo[hidden]{display:none}
+#modal-demo{color:#89f4df;border-color:#498486;margin-right:4px}
