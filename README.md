@@ -4,6 +4,11 @@
 
 A collection of my work in AI agents, backend engineering and software reliability. Filter the projects by category, then select a card to see the problem, implementation details, technology stack and source code. Keyboard users can open a card with Enter or Space and close it with Escape.
 
+## Engineering tools
+
+- [Aetheris](https://github.com/Xatreus/Aetheris) tests AI endpoints with generated cases, saves replies and compares runs to find regressions.
+- [NexPilot](https://github.com/Xatreus/NexPilot) answers questions about a codebase, prepares changes and helps investigate CI failures. Users review patches before applying them or opening draft pull requests.
+
 ## Featured project · [RIFT](https://github.com/Xatreus/RIFT)
 
 [Try RIFT in your browser](https://xatreus.github.io/abdul-rahman-portfolio/rift/). Ask **How do I run it?** in the sample project. RIFT shows the command and links to the instructions in the README. Add your own files to get an automatic summary, find commands or calculate totals and averages for complete numeric CSV columns. Copy the result or download it with citations. The dark blue workspace processes files in your tab and clears them on reload.
